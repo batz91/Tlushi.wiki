@@ -1,43 +1,23 @@
-Team members:
-
-
-Gal Batz, Amir Erez, Asaf Ben Eliezer, Itai Gafni.
-
-Crew variance:
-In our crew every memmber control diffrent fields like creativity design and functional aspects.
-Some of the crew members have experience in programing and design applications.
-
-Client:
-Tlushi- An organization that works to improve workers rights by technology.
-
-Contributor Code of Conduct:
-We are committed to making participation in this project a harassment-free experience for everyone, regardless of level of experience, gender, gender identity and expression, sexual orientation, disability, personal appearance, body size, race, ethnicity, age, or religion.
-
-Communication:
-
-Gitter, whatsApp, email.
-
-=================================================================================================================
-
 # Team Page
 
 ## Team Members
 <a href="https://github.com/erezam">
-<img src="https://avatars0.githubusercontent.com/u/26038308?v=3&u=e1fa6462222eb0255d4d6964ee822650f46efd66&s=400" alt="Amir Erez" width="100" height="100">
-<a href="https://github.com/AvivSan90">
-<img src="https://avatars2.githubusercontent.com/u/26038335?v=3&s=460" alt="Aviv Sanilevich" width="100" height="100">
-<a href="https://github.com/rubenaz">
-<img src="https://avatars1.githubusercontent.com/u/26063389?v=3&s=460" alt="Ruben Azoulay" width="100" height="100">
-<a href="https://github.com/sabagsapir">
-<img src="https://avatars2.githubusercontent.com/u/7521986?v=3&s=460" alt="Sapir Sabag" width="100" height="100">
-<a href="https://github.com/LevyIdan">
-<img src="https://avatars1.githubusercontent.com/u/26045392?v=3&s=460" alt="Idan Levy" width="100" height="100"><sup>1</sup>
+<img src="https://avatars3.githubusercontent.com/u/26038307?v=3&s=460" alt="Amir Erez" width="100" height="100">
+<a href="https://github.com/batz91">
+<img src="https://avatars2.githubusercontent.com/u/26038286?v=3&s=400" alt="Gal Batz" width="100" height="100">
+<a href="https://github.com/itai00">
+<img src="https://avatars0.githubusercontent.com/u/20878084?v=3&s=400" alt="Itai Gafni" width="100" height="100">
+<a href="https://github.com/asafbn">
+<img src="https://avatars2.githubusercontent.com/u/26061310?v=3&s=400" alt="Asaf Ben Eliezer" width="100" height="100">
+<sup>1</sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 26, Aviv do not use Mac,
-Ruben is new immigrant from Nice,France.
+In our crew every memmber control diffrent fields like creativity design and functional aspects.
+Some of the crew members have experience in programing and design applications.
 
 ## Client
+
+Tlushi- An organization that works to improve workers rights by technology.
 
 ### Other stakeholders in the project
 - Course team
@@ -60,9 +40,3 @@ This Code of Conduct is adapted from the Contributor Covenant, version 1.0.0, av
 We discuss development at our [gitter channel](https://gitter.im/Hahot-Hameshulash/Lobby)
 We discuss development at our whatsapp group.
 Please post suggestions and bug report as issues. 
-
-
-team.txt
-פתח באמצעות Google Docs
-מציג את team.txt.
- 
