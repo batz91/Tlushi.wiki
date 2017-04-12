@@ -12,8 +12,10 @@
 <sup>1</sup>
 
 ## Team Diversity
-In our crew every memmber control diffrent fields like creativity design and functional aspects.
+In our crew we have 5 members. All team members are from different location, different skills , different ages(range 21-28) , different experiences. every memmber control specific field like creativity design and functional aspects.
 Some of the crew members have experience in programing and design applications.
+All the team members lived and raised in jerusalem but in diffrent neighborhoods. we all studied in different high-schools.
+ 
 
 ## Client
 
