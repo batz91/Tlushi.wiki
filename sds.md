@@ -51,6 +51,8 @@ The only data we save is the user data for login purposes and saving the final r
 
 #### Security
 
+The software will work only with the company email which is already secured and with a DB that has the highest securities possible.
+
 ### Initial Test Plan (optional)
 
 ### Wireframes
