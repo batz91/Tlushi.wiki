@@ -30,7 +30,7 @@
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-![project logo (this one for is taken from basecamp - a project management service)](https://drive.google.com/open?id=0B7hpop-ol75wc3JKWWJMQmhMVEU.png)
+![](https://drive.google.com/open?id=0B7hpop-ol75wc3JKWWJMQmhMVEU)
 
 ### Deployment Diagrams
 
