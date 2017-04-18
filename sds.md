@@ -29,7 +29,7 @@
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
-![Sequance Tlushi](https://drive.google.com/open?id=0B7hpop-ol75wc3JKWWJMQmhMVEU)
+![Sequance diagram ](https://drive.google.com/open?id=0B7hpop-ol75wc3JKWWJMQmhMVEU)
 
 ### Deployment Diagrams
 
