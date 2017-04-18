@@ -53,6 +53,18 @@ The only data we save is the user data for login purposes and saving the final r
 
 The software will work only with the company email which is already secured and with a DB that has the highest securities possible.
 
+### Risk Management
+
+|   | Risk | Severity | Probability |Prevention Program| Treatment Program |
+|---|------|----------|----------|------|----|
+| 1 | Complicated requirements | 2 | 1 | We will meet the client<br/> to match expectaions between us | - |
+| 2 | New development environment | 1 | 3 | Take an online Mean course<br/> Build Prototype and working together <br/>to get over the gaps | Change the work environment to one we know better|
+| 3 | Busy schdule at the college | 1 | 3 |The college is considerate about this | - |
+| 4 | The client is not satisfied about the app | 1 | 1 |We will make a several apointment with client to show him the progress| We will try to make the requested changes in time|
+| 5 | The clien have a lot of requirements | 2 | 1 | We ask the client to give us the must emergent requirements|Meet with the head of the curse to try and solve expectations|
+| 6 | Unexpected requirement change | 3 | 2 | developing the application in a modulure way , so it can be flixeble for changing| We will try to meet the requirements as fast as we can|
+| 7 | Use the camera in the app | 1 | 3 |Reading online materials and consultations with experienced people|Use the default phone camera and only uploading the picture to the app| 
+
 ### Initial Test Plan (optional)
 
 ### Wireframes
