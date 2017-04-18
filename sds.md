@@ -40,8 +40,14 @@
 ![sequance diagram](http://i64.tinypic.com/2irm1c.png)
 
 ### Persistence
+The only data we save is the user data for login purposes and saving the final report in image format. (check necessity with the client).
 
 ### Non-functional Requirements
+
+- The client side app will be simple to use.
+- The data that is send to the DB and to the employer will be fast. (<3s)
+- The final report will generate fast. (<2s)
+- The final report will be easy to read.
 
 #### Security
 
