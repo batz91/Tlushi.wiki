@@ -65,6 +65,8 @@ The software will work only with the company email which is already secured and 
 | 6 | Unexpected requirement change | 3 | 2 | developing the application in a modulure way , so it can be flixeble for changing| We will try to meet the requirements as fast as we can|
 | 7 | Use the camera in the app | 1 | 3 |Reading online materials and consultations with experienced people|Use the default phone camera and only uploading the picture to the app| 
 
+
 ### Initial Test Plan (optional)
 
 ### Wireframes
+
