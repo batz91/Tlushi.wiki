@@ -2,6 +2,12 @@
 
 ## Introduction Document Goals
 
+- Planing the system correctly and efficiently.
+- Dividing code to organized structure.
+- Keeping our project modular.
+- Priority arranging using risks and demands charts.
+- Help focus on specific problems.
+
 ### Main Product Features & Capabilities
 
 ## Related Documentation
