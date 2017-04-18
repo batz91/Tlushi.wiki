@@ -30,7 +30,7 @@
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-
+![sequance diagram](http://i64.tinypic.com/2irm1c.png)
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
