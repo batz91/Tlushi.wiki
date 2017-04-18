@@ -32,11 +32,9 @@
 
 #### Deployment Diagram
 ![Deployment diagram](http://i64.tinypic.com/2eygnk7.png)
-### Deployment Diagrams
 
 #### Sequance diagram
 ![sequance diagram](http://i64.tinypic.com/2irm1c.png)
-### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
 
