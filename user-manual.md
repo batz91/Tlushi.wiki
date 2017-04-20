@@ -28,17 +28,3 @@ To use our app you need to enter to the web application.
 
 ## How to Report bugs
 At the buttom of the app we have a button report to send us an email with the problem.
-
-## How to get the code
-The code will be on our github page.
-
-## Project lisence
-Our code is an open source code with copyrights to JCE.
-
-## Labieres & Files
-
-## Debug
-
-## New version
-
-## Bug list
