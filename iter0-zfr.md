@@ -13,7 +13,7 @@
 ## Team Roles
 
 ## Task Management
--[Main Task Board](https://github.com/batz91/Tlushi/projects/1)
+- [Main Task Board](https://github.com/batz91/Tlushi/projects/1)
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation
 #### Screen shots
