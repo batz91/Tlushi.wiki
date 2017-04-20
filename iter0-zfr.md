@@ -30,4 +30,4 @@
 
 ### Process, Methods & Tools
 
-## Next [[Iter1-MVP-XXX]] Planning
+## Next [[Iter1-MVP](https://github.com/batz91/Tlushi/wiki/Iter1-MVP)] Planning
