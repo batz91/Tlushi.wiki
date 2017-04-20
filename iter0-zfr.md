@@ -21,6 +21,7 @@
 
 ## Documentation
 [User Manual](https://github.com/batz91/Tlushi/wiki/user-manual)
+
 [Development Manual](https://github.com/batz91/Tlushi/wiki/Development-manual)
 
 ## Meeting Summaries
