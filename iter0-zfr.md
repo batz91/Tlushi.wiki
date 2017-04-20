@@ -1,6 +1,14 @@
 # Iteration 0 - Zero Feature Release
 
 ## Iteration Goals
+- List of demands and user stories ordered by the client needs and divided by iterations.
+- Completion of familiarity with the required development tools.
+- Preliminary documentation.
+- Set milestones for iterations.
+- Divide the work into tasks and estimate time for each task.
+- Divide the work between the crow members.
+- Getting started with version control.
+- Upload the prototype.
 
 ## Team Roles
 
