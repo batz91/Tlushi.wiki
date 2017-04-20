@@ -16,6 +16,7 @@
 - [Main Task Board](https://github.com/batz91/Tlushi/projects/1)
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation
+1 week
 #### Screen shots
 
 ## Documentation
