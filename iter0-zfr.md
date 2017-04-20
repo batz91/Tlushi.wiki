@@ -20,7 +20,7 @@
 #### Screen shots
 
 ## Documentation
-[User manuel] (https://github.com/batz91/Tlushi/wiki/user-manual)
+[User manuel](https://github.com/batz91/Tlushi/wiki/user-manual)
 Relevant docs. diagrams
 
 ## Meeting Summaries
