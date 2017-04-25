@@ -16,7 +16,7 @@ At this iteration we will build the main functionality of our softwares.
 #### Total Estimation
 1 week
 #### Screen shots
-
+![](http://tinypic.com/r/2ewib8o/9)
 ## Meeting Summaries
 
 ## Retrospective
