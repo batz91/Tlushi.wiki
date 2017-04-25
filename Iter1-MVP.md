@@ -17,10 +17,17 @@ At this iteration we will build the main functionality of our softwares.
 1 week
 #### Screen shots
 ![](http://tinypic.com/r/2ewib8o/9)
+## Documentation
+[User Manual](https://github.com/batz91/Tlushi/wiki/user-manual)
+
+[Development Manual](https://github.com/batz91/Tlushi/wiki/Development-manual)
+
 ## Meeting Summaries
 
 ## Retrospective
 
 ### Process, Methods & Tools
+
+## Next [[Iter1-MVP](https://github.com/batz91/Tlushi/wiki/Iter1-MVP)] Planning
   
 
