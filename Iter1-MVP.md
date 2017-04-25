@@ -16,7 +16,8 @@ At this iteration we will build the main functionality of our softwares.
 #### Total Estimation
 1 week
 #### Screen shots
-![](http://tinypic.com/r/2ewib8o/9)
+![](http://i65.tinypic.com/2ewib8o.png)
+
 ## Documentation
 [User Manual](https://github.com/batz91/Tlushi/wiki/user-manual)
 
@@ -29,5 +30,3 @@ At this iteration we will build the main functionality of our softwares.
 ### Process, Methods & Tools
 
 ## Next [[Iter1-MVP](https://github.com/batz91/Tlushi/wiki/Iter1-MVP)] Planning
-  
-
