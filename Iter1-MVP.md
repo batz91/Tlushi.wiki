@@ -1,11 +1,13 @@
 ## Iteration 1
 
-#At this iteration we will build the main functionality of our softwares.
+At this iteration we will build the main functionality of our softwares.
 
 ## Iteration Goals
+
 -Finish last stages of bulding the prototype.
 -Start working on functionality of both employee and client side.
--Employee side: upload picture that have been taken by the client, recive it,upload it and present it on the screen.
+-Employee side: upload picture that have been taken by the client,
+ recive it,upload it and present it on the screen.
 -Client side: build the first page of the app and create camera functionality as taking a pic.
 
 ## Task Management
