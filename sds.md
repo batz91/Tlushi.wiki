@@ -66,7 +66,15 @@ The software will work only with the company email which is already secured and 
 | 7 | Use the camera in the app | 1 | 3 |Reading online materials and consultations with experienced people|Use the default phone camera and only uploading the picture to the app| 
 
 
-### Initial Test Plan (optional)
-
+### Initial Test Plan
+- Firebase database- add/remove/update users details
+- Firebase storage: 
+  - Upload image with diffrent format to the firebase storage from ios/android.
+  - Save in the database of the users the url of the image in the paycheck field.
+  - Show the image in the web app with the details of the user.
+- Make sure that for each tlushi worker have diffrent paycheck image and there is no duplicates (each worker work on 
+  diffrent client-paycheck).
+- Read data from database and storage will be private. 
+- Validation of the fields in the app.
+- Camera show image in both O.S ios/android.
 ### Wireframes
-
