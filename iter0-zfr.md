@@ -11,6 +11,10 @@
 - Upload the prototype.
 
 ## Team Roles
+1. Scrum master - Amir Erez.
+2. Product owner - Gal Batz.
+3. Dev. Stakeholder - Itai Gafni.
+4. Architecture designer - Asaf Ben Eliezr.
 
 ## Task Management
 - [Main Task Board](https://github.com/batz91/Tlushi/projects/1)
@@ -25,7 +29,9 @@
 [Development Manual](https://github.com/batz91/Tlushi/wiki/Development-manual)
 
 ## Meeting Summaries
-
+23.3 - Introductory meeting with Hadas and Aviad(Tlushi agent)
+23.4 - Meeting with hadas , We talked about the current state of the project.
+27.4 - Second meeting with Aviad , Display a prototype And a discussion of the progress of the project
 ## Retrospective
 
 ### Process, Methods & Tools
