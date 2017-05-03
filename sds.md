@@ -32,8 +32,10 @@
 ### Deployment Diagram
 ![Deployment diagram](http://i64.tinypic.com/2eygnk7.png)
 
-### CRC Cards & Class Diagrams
+### Class Diagrams
 ![CRC Cards & Class Diagrams](http://i66.tinypic.com/29wu7iq.png)
+
+### CRC Cards
 
 ### Behaviour : Sequence and/or State Diagrams
 ![sequance diagram](http://i64.tinypic.com/2irm1c.png)
