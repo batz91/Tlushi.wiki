@@ -34,6 +34,18 @@
 - 27.4 - Second meeting with Aviad , Display a prototype And a discussion of the progress of the project
 ## Retrospective
 
+### Deployment Diagram
+![Deployment diagram](http://i64.tinypic.com/2eygnk7.png)
+
+### Class Diagrams
+![Class Diagrams](http://i66.tinypic.com/29wu7iq.png)
+
+### CRC Cards
+![CRC Cards](http://i63.tinypic.com/2vjr040.jpg)
+
+### Behaviour : Sequence and/or State Diagrams
+![sequance diagram](http://i64.tinypic.com/2irm1c.png)
+
 ### Process, Methods & Tools
 - Visual Studio Code.
 - Firebase Database.
