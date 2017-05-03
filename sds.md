@@ -35,7 +35,7 @@
 ![Class Diagrams](http://i66.tinypic.com/29wu7iq.png)
 
 ### CRC Cards
-![CRC Cards](http://tinypic.com/r/miixf/9)
+![CRC Cards](http://i65.tinypic.com/9r2elw.png)
 
 ### Behaviour : Sequence and/or State Diagrams
 ![sequance diagram](http://i64.tinypic.com/2irm1c.png)
