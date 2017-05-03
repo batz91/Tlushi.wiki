@@ -77,4 +77,3 @@ The software will work only with the company email which is already secured and 
 - Read data from database and storage will be private. 
 - Validation of the fields in the app.
 - Camera show image in both O.S ios/android.
-### Wireframes
