@@ -17,7 +17,7 @@ At this iteration we will build the main functionality of our softwares.
 1 week
 #### Screen shots
 ![](http://i66.tinypic.com/309kirq.png)
-![](http://i64.tinypic.com/2s1lzle.png)
+![](http://i64.tinypic.com/rlcln5.png)
 
 ## Documentation
 [User Manual](https://github.com/batz91/Tlushi/wiki/user-manual)
