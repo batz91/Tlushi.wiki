@@ -35,5 +35,7 @@
 ## Retrospective
 
 ### Process, Methods & Tools
-
+- Visual Studio Code.
+- Firebase Database.
+- Ionic2 Framework.
 ## Next [[Iter1-MVP](https://github.com/batz91/Tlushi/wiki/Iter1-MVP)] Planning
