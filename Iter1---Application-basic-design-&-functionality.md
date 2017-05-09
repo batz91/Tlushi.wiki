@@ -12,7 +12,7 @@ At this iteration we will build the main functionality of our softwares.
 
 ## Task Management
 - [Main Task Board](https://github.com/batz91/Tlushi/projects/1)
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+#### links to [issues](https://github.com/batz91/Tlushi/milestone/2) and boards
 #### Total Estimation
 2 week
 #### Screen shots
