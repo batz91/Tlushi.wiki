@@ -16,10 +16,10 @@ At this iteration we will build the main functionality of our softwares.
 #### Total Estimation
 2 week
 #### Screen shots
-#####Employee app:
+##### Employee app:
 ![](http://i66.tinypic.com/309kirq.png)
 
-#####User app 
+##### User app 
 -Open screen 
 ![](http://i68.tinypic.com/2i93rrr.png)
 -Upload paycheck screen
