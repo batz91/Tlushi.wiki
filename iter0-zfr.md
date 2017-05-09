@@ -31,7 +31,6 @@
 ## Meeting Summaries
 - 23.3 - Introductory meeting with Hadas and Aviad(Tlushi agent).
 - 23.4 - Meeting with hadas , We talked about the current state of the project.
-- 27.4 - Second meeting with Aviad , Display a prototype And a discussion of the progress of the project
 ## Retrospective
 
 ### Deployment Diagram
