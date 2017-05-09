@@ -30,4 +30,4 @@ At this iteration we will build the main functionality of our softwares.
 
 ### Process, Methods & Tools
 
-## Next [[Iter2](https://github.com/batz91/Tlushi/wiki/Iteration-2---Firebase] Planning
+## Next [[Iter2](https://github.com/batz91/Tlushi/wiki/Iteration-2---Firebase)] Planning
