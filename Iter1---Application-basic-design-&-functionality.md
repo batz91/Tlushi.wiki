@@ -24,6 +24,9 @@ At this iteration we will build the main functionality of our softwares.
 ![](http://i68.tinypic.com/2i93rrr.png)
 ##### Upload paycheck screen
 ![](http://i68.tinypic.com/2zzjbih.jpg)
+#### Board
+![](http://i66.tinypic.com/6zr9sj.png)
+
 
 ## Documentation
 [User Manual](https://github.com/batz91/Tlushi/wiki/user-manual)
