@@ -36,7 +36,7 @@ At this iteration we will build the main functionality of our softwares.
 [Development Manual](https://github.com/batz91/Tlushi/wiki/Development-manual)
 
 ## Meeting Summaries
-- 27.4 - Second meeting with Aviad(Tlushi agent), Display a prototype And a discussion of the progress of the project.
+- 27.4 - Meeting with Aviad(Tlushi agent), Display a prototype And a discussion of the progress of the project.
 
 ## Retrospective
 
