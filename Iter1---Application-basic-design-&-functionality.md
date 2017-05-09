@@ -15,17 +15,21 @@ At this iteration we will build the main functionality of our softwares.
 #### links to [issues](https://github.com/batz91/Tlushi/milestone/2) and boards
 #### Total Estimation
 2 week
-#### Screen shots
+
+#### Board Screen shots
+![](http://i66.tinypic.com/6zr9sj.png)
+
+#### Prototype Screen shots
 ##### Employee app:
 ![](http://i66.tinypic.com/309kirq.png)
 
-##### User app 
+##### User app:  
 ##### Open screen 
 ![](http://i68.tinypic.com/2i93rrr.png)
 ##### Upload paycheck screen
 ![](http://i68.tinypic.com/2zzjbih.jpg)
-#### Board
-![](http://i66.tinypic.com/6zr9sj.png)
+
+
 
 
 ## Documentation
