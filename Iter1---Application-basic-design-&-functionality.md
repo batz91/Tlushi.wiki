@@ -18,7 +18,7 @@ At this iteration we will build the main functionality of our softwares.
 #### Screen shots
 ![](http://i66.tinypic.com/309kirq.png)
 ![](http://i68.tinypic.com/2i93rrr.png)
-![](http://i64.tinypic.com/xla61l.jpg)
+![](http://i68.tinypic.com/2zzjbih.jpg)
 
 ## Documentation
 [User Manual](https://github.com/batz91/Tlushi/wiki/user-manual)
