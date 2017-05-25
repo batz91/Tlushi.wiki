@@ -14,7 +14,7 @@ At this iteration we build the output report for the client.
 
 ## Task Management
 - [Main Task Board](https://github.com/batz91/Tlushi/projects/1)
-#### links to [issues](../milestones/4) and boards
+#### links to [issues](https://github.com/batz91/Tlushi/milestone/4) and boards
 #### Total Estimation
 2 week
 #### Screen shots
