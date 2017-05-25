@@ -13,7 +13,7 @@ At this iteration we will work on the connection between our apps and firebase.
   - make button for choose wich paycheck we want to work on.
 ## Task Management
 - [Main Task Board](https://github.com/batz91/Tlushi/projects/1)
-#### links to [issues](../milestones/4) and boards
+#### links to [issues](../milestones/3) and boards
 #### Total Estimation
 2 week
 #### Screen shots
