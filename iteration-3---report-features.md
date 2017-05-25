@@ -1,0 +1,34 @@
+## Iteration 3
+
+At this iteration we build the output report for the client.
+
+## Iteration Goals
+
+- Finish last calculations of the fields from the form.
+- Building a frame of the report.
+- Fill the frame according to the calculations. 
+- Building an automatic system for mailing the report back to the user.
+- Generate a pdf file from the report. 
+- Create admin settings options.
+- Backup data to the computer button.
+
+## Task Management
+- [Main Task Board](https://github.com/batz91/Tlushi/projects/1)
+#### links to [issues](../milestones/3) and boards
+#### Total Estimation
+2 week
+#### Screen shots
+![]()
+
+## Documentation
+[User Manual](https://github.com/batz91/Tlushi/wiki/user-manual)
+
+[Development Manual](https://github.com/batz91/Tlushi/wiki/Development-manual)
+
+## Meeting Summaries
+
+## Retrospective
+
+### Process, Methods & Tools
+
+## Next [[]()]
