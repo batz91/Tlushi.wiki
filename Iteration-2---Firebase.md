@@ -25,7 +25,8 @@ At this iteration we will work on the connection between our apps and firebase.
 [Development Manual](https://github.com/batz91/Tlushi/wiki/Development-manual)
 
 ## Meeting Summaries
-
+- 16.5 present to Aviad the final prototype. Aviad need to send us the final output report and the design
+for the user application.  
 ## Retrospective
 
 ### Process, Methods & Tools
