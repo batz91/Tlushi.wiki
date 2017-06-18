@@ -1,6 +1,6 @@
 ## Iteration 3
 
-At this iteration we build the output report for the client.
+At this iteration we build the output report for the client and some admin features.
 
 ## Iteration Goals
 
