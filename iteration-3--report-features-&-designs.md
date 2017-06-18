@@ -18,7 +18,8 @@ At this iteration we build the output report for the client.
 #### Total Estimation
 2 week
 #### Screen shots
-![]()
+![](http://i63.tinypic.com/2uykj0x.png)
+![](http://i66.tinypic.com/15qukgg.png)
 
 ## Documentation
 [User Manual](https://github.com/batz91/Tlushi/wiki/user-manual)
