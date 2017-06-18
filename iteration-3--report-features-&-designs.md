@@ -27,7 +27,8 @@ At this iteration we build the output report for the client and some admin featu
 [Development Manual](https://github.com/batz91/Tlushi/wiki/Development-manual)
 
 ## Meeting Summaries
-
+- 14.6 present to avid the final product. explained how to work with the employee web-app and the user app.
+aviad ask to add some little design changes 
 ## Retrospective
 
 ### Process, Methods & Tools
