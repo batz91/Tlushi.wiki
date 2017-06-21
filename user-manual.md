@@ -23,11 +23,11 @@ To use our app you need to enter to the web application.
 2. Access employee account.
 3. Pulling paycheck photo.
 4. Fill the form base on the paycheck.
+5. Click calculate
+6. Send final report back to user. 
 
 #### Employee form example
 ![Employee form](http://i63.tinypic.com/2gyd2zo.png)
-5. Click calculate
-6. Send final report back to user. 
 
 #### Final report example
 ![Final report](http://i64.tinypic.com/28s7vqw.png)
