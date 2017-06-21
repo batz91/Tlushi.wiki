@@ -24,7 +24,7 @@ At this iteration we will test our softwares fix bugs and We will announce a fin
 [Development Manual](https://github.com/batz91/Tlushi/wiki/Development-manual)
 
 ## Meeting Summaries
--
+- we met with Avihad and another Tlushi staff member. we showed them out each product work and reviewed the code with them so that in the feature they can change things freely in the apps.
 ## Retrospective
 
 ### Process, Methods & Tools
