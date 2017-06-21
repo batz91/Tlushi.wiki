@@ -4,7 +4,6 @@ The code will be on our github page.
 ## Project lisence
 Our code is an open source code with copyrights to JCE.
 ## Code access
-The code can be achived in our [code page](https://github.com/batz91/Tlushi)
 ## Code Structure
 The code is managed on 'github', and was written by the following languages:
 -HTML
