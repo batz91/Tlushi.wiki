@@ -12,7 +12,7 @@ To use our app you need to enter to the web application.
 
 ## How to use
 
-## User side :
+### User side :
 1. Enter email.
 2. Take a photo of your paycheck or open from gallarey.
 3. Click send.
@@ -24,7 +24,7 @@ To use our app you need to enter to the web application.
 #### Paycheck sent confrimation screen:
 ![Paycheck sent confrimation screen:](http://i66.tinypic.com/6xqhz7.png)
 
-## Employee side : 
+### Employee side : 
 1. Enter to the web application.
 2. Access employee account.
 3. Pulling paycheck photo.
@@ -38,7 +38,7 @@ To use our app you need to enter to the web application.
 #### Final report example:
 ![Final report](http://i64.tinypic.com/28s7vqw.png)
 
-## Admin side :
+### Admin side :
 1. Connect to employee software as administrator with username and password.
 2. Now you will have the following options:
    - Viewing previously submitted reports.
