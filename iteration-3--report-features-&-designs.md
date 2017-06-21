@@ -30,7 +30,14 @@ At this iteration we build the output report for the client and some admin featu
 - 14.6 present to avid the final product. explained how to work with the employee web-app and the user app.
 aviad ask to add some little design changes 
 ## Retrospective
-
+ In this iteration we try to complete all our goals to start the next iteration with checking the code and find bugs.
+ We succeed to finish the last calculation of the fields at the employee app. we wrote an algorithm with aviad(tlushi) .
+ We built a frame of the report.
+ At the beginning of the iteration we decide to generate a pdf file, during the iteration we decide with aviad to generate  
+ a image output file.
+ We built an admin settings options to backup database and also for dynamic changes.
+ We found out that we cant complete the task of automatic email system, we decide to complete this task in the next 
+ iteration. 
 ### Process, Methods & Tools
 
 ## Next [[iter4](https://github.com/batz91/Tlushi/wiki/Iteration-4---Software-testing-and-final-product-extraction)]
