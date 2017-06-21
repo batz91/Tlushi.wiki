@@ -5,7 +5,7 @@ The code will be on our github page.
 Our code is an open source code with copyrights to JCE.
 ## Code access
 
-##Code Structure
+## Code Structure
 The code is managed on 'github', and was written by the following languages:
 -HTML
 -Angular2-ionic framework
@@ -13,19 +13,21 @@ The code is managed on 'github', and was written by the following languages:
 -Javascript
 
 ## Labieres & Files
-#Labieres:
+# Labieres:
 -Firebase
 -emailJs
 -ionic
 -cordova
 -jquery
-#Files:
+
+# Files:
 -HTML2canvas.js
 
-##Compilation
+## Compilation
 to compile it: ionic build
 HTML compilation is not needed.
 
+## Technical Support and Bugs
 For any problem and technical support you can contact us with the contact details at the following page:##Technical Support and Bugs:
 [Tlushi team page](https://github.com/batz91/Tlushi)
 
