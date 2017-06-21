@@ -39,7 +39,9 @@ At this iteration we will build the main functionality of our softwares.
 - 27.4 - Meeting with Aviad(Tlushi agent), Display a prototype And a discussion of the progress of the project.
 
 ## Retrospective
-
+we started the basic design of the user application and the employee application. we started using angular 
+for the employee part but found it less suitable for the employee application part so we start using regular HTML and JS for the employee part and we found ionic angular which is easier for develop apps for the smartphone.
+We presented avihad with a prototype and continued with development of the database 
 ### Process, Methods & Tools
 
 ## Next [[Iter2](https://github.com/batz91/Tlushi/wiki/Iteration-2---Firebase)] Planning
