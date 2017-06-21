@@ -5,7 +5,8 @@ The code will be on our github page.
 Our code is an open source code with copyrights to JCE.
 ## Code access
 
-##The code is managed on 'github', and was written by the following languages:
+##Code Structure
+The code is managed on 'github', and was written by the following languages:
 -HTML
 -Angular2-ionic framework
 -CSS
